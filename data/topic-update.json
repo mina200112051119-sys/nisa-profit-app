@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-15T06:47:14.845067+00:00",
+  "updated_at": "2026-12-15T19:30:54.138067+00:00",
   "headlines": [
-    {
-      "title": "ユカリア、富士通◆今日のフィスコ注目銘柄◆ - Yahoo!ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbV9hNGF5bzJUc2RoRWp3VmVQQ1pDUlgzdm5wQW5vamZqVHloX2ZLYmpzLVJIdUpDazYybVZsNGZDWkVWZUVUS3p4eUptRk1iVW5UTUNlaGR3NkoyeHRoU3Fuc0RmeUQ0N0NDb0REbHJYT1ZMMmt2UkRkVlYzSmxSRTBYTlNvRDQ?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 23:38:42 GMT",
-      "source": "Yahoo!ファイナンス"
-    },
     {
       "title": "AI株から医薬品株へ？ 株価堅調の背景と注目銘柄 - プロに聞く きょうの注目テーマ - 日経CNBC online",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43NGFSc0wwMS1TZXpXZ2p2LXZNLTNnWnM4eUNJZjVUZUhMcGtSczhZSHRHM3dWdGVrSi01ZFZxNHhmR1NwVDJWc3Z1R05kTmFJWTNDTA?oc=5",
       "pubDate": "Fri, 11 Dec 2026 02:19:47 GMT",
       "source": "日経CNBC online"
+    },
+    {
+      "title": "ユカリア、富士通◆今日のフィスコ注目銘柄◆ - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbV9hNGF5bzJUc2RoRWp3VmVQQ1pDUlgzdm5wQW5vamZqVHloX2ZLYmpzLVJIdUpDazYybVZsNGZDWkVWZUVUS3p4eUptRk1iVW5UTUNlaGR3NkoyeHRoU3Fuc0RmeUQ0N0NDb0REbHJYT1ZMMmt2UkRkVlYzSmxSRTBYTlNvRDQ?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 23:38:42 GMT",
+      "source": "Yahoo!ファイナンス"
     },
     {
       "title": "リッジアイ、スクエニＨＤ◆今日のフィスコ注目銘柄◆ - Yahoo!ファイナンス",
@@ -44,12 +44,6 @@
       "source": "Yahoo!ファイナンス"
     },
     {
-      "title": "PSOL、キオクシアHD◆今日のフィスコ注目銘柄◆ - Yahoo!ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObUo0aGJUUkVJVW9sSWhfNXJyUy1CVEg0MHBFUkxVX1lSRmZSX2VQYmd0bElIVjhnM3JDTUR2aFBwNnhmQm90NVRyZkkwZWJOZDliZDJlVklGdThlMFVINGctTlVhUExjODMtaHQ3SjZETm53WjFBSjNDZ0hSSFQ2VUNtSzdDMGc?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
       "title": "プラスアルファ、浜ゴム◆今日のフィスコ注目銘柄◆ - Yahoo!ファイナンス",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNzUyYTZ5SVp4YXZYanZLOThNZ21mS3ZrSmJkTXdqdkd3VGg1WndTa3QycmoyNVdKX1ZPT3p0eTl6N1FRTGszd083a2FTM3Rhb1lyNFplN1hncjR6SUxxODlHZVVyeHRLckhpQi1Cc0sxeDNmd3VoV0xOT2FFZkx6SUJyemJLU0U?oc=5",
       "pubDate": "Mon, 07 Dec 2026 23:58:03 GMT",
@@ -62,15 +56,21 @@
       "source": "Yahoo!ファイナンス"
     },
     {
-      "title": "アゼアス、東宝◆今日のフィスコ注目銘柄◆ - Yahoo!ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd2Y4MGdxQ2dDZU95YllZRzZjd2pkVmNJSGJPZnZCT2JQM09aY2lrUEh4TFdoQmw3U3dteklNM2w0eGk5eUk5R0NUY3JXS2tRNVBuVmUwaUtMaWR0ZWg1TkY0Q1FjNlV5UThoZEFKZk1uRGxkQVU0ZXBUQll2ZkhIdUI3NG8xc00?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "title": "PSOL、キオクシアHD◆今日のフィスコ注目銘柄◆ - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObUo0aGJUUkVJVW9sSWhfNXJyUy1CVEg0MHBFUkxVX1lSRmZSX2VQYmd0bElIVjhnM3JDTUR2aFBwNnhmQm90NVRyZkkwZWJOZDliZDJlVklGdThlMFVINGctTlVhUExjODMtaHQ3SjZETm53WjFBSjNDZ0hSSFQ2VUNtSzdDMGc?oc=5",
+      "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
       "source": "Yahoo!ファイナンス"
     },
     {
       "title": "カナモト、明電舎◆今日のフィスコ注目銘柄◆ - Yahoo!ファイナンス",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNjg1eVVjcUVJbHBWTmRlUmtrTzZuenpaQTg0dHhMajMyWnp1R2U1LVJ1SVBUc0RqTUxKUWVCajUzcVpQUFJKNmxIN3NoMnE0VkE4SXVxalpqTk9JV0pKZ0psMVc1d00xOE8wSU52Mm9qb3BsSzh5YXMyVXVONDFVU2x2NHRQX2c?oc=5",
       "pubDate": "Sun, 06 Dec 2026 23:51:08 GMT",
+      "source": "Yahoo!ファイナンス"
+    },
+    {
+      "title": "アゼアス、東宝◆今日のフィスコ注目銘柄◆ - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd2Y4MGdxQ2dDZU95YllZRzZjd2pkVmNJSGJPZnZCT2JQM09aY2lrUEh4TFdoQmw3U3dteklNM2w0eGk5eUk5R0NUY3JXS2tRNVBuVmUwaUtMaWR0ZWg1TkY0Q1FjNlV5UThoZEFKZk1uRGxkQVU0ZXBUQll2ZkhIdUI3NG8xc00?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
       "source": "Yahoo!ファイナンス"
     },
     {
@@ -86,9 +86,9 @@
       "source": "Yahoo!ファイナンス"
     },
     {
-      "title": "マテリアルグループ、カプコン◆今日のフィスコ注目銘柄◆ - Yahoo!ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVUxrZjFIeDFBSnRFTm5NRjhsdjN5NzFLT1BwWFlGRjAycG0yYWk1S3BOTUdGMUp1Y2RnemFINC0tWTNNT0JRZjlIYUoxa3ltOERXRzc4R2NrTV95VVJuQU1iSFVOcXo5UVNUU0VSdzE2R0tPVVJiNzhqNUpOVkpSOVdEYXo1bFE?oc=5",
-      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "title": "パンチ、任天堂◆今日のフィスコ注目銘柄◆ - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV2RBbzZqajE1WlBzZmFPdjJpaHdpZXhxMmJXR0FVSk9nYjVPMmhMZFRrWnUyVmFJd3VTM3ZpeGE5ZV9FNGtVaHp0YjNtTGk2TUhVNUVfYl9GQ2p4YTZGRzhvM1huS3Q3S0FHOU91R25kN0hOZFNpWXZGRnhrdjFoNDJXZ3I4VFE?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
       "source": "Yahoo!ファイナンス"
     },
     {
@@ -106,8 +106,14 @@
     {
       "title": "先週の話題レポート: 今後の上昇を見据えた銘柄選択(フィスコ) - Yahoo!ファイナンス",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTDVQR2gzeU9JbmlzZUtLTHY2dDR4a2pyRDJrdVVvSS00cVV5aGJoRC0zMWF3cU5tV0txdThxRl9sTEt4RUs4blBkMGVkZjk5NXFSSW05UTZ1d1FNa2c1RE8wSU9zWDgzN3hDaWs1ZFBTUGZvMGFkMEs0VU5hMDlHSEhmQm5oREE?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 02:30:00 GMT",
+      "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
       "source": "Yahoo!ファイナンス"
+    },
+    {
+      "title": "話題の銘柄を25日移動平均線で検証！【チャート分析で振り返る：SHIFT（3697）】 - よるかぶラボ | ジャパンネクスト証券 - Japannext Co., Ltd.",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkd3laSGNTRzNpWVEyV1BRUjhCRTFYa3dxenB0QU92eXVWdGx3cEZ5UUxyVHdLUW1iT3FDYkZDajEzS1J1enhXUTQzYmk3SUxSaUpHMW5HT2NDUzQwYlFQSTFuYw?oc=5",
+      "pubDate": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "source": "Japannext Co., Ltd."
     },
     {
       "title": "【日本株】株価上昇に期待できる｢2026年の大本命株｣5銘柄！ フィジカルAIが話題の｢ファナック｣、今期は減益も来期は2ケタ増益予想の｢トヨタ自動車｣に注目！ - ダイヤモンド・オンライン",
@@ -122,21 +128,21 @@
       "source": "株探"
     },
     {
-      "title": "日経半導体株指数 リアルタイムチャート・推移:株価指数 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTNnFvclFVMXEtTDRad083UUNyWkszRGhxWTJDQTFWUDZ0MndKdzd0TXcxVWhfY19FR1k5azN0WWVpeFVBcGRuTXp2NWhGd2dxSnJHdjZKTFdYQQ?oc=5",
-      "pubDate": "Tue, 19 May 2026 06:09:17 GMT",
-      "source": "日本経済新聞"
-    },
-    {
       "title": "話題株ピックアップ【夕刊】（3）：アイピーエス、ネクステージ、サイバーセキュリティー関連(株探ニュース) - Yahoo!ファイナンス",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWUF1R1Bvd2hFbWlFTjJYWlNXZDdGU3FZTzlodjJpb3VXV3JWNmRLMGUyVjh0dTgxd3R5ZE5LTFFPRUJ1QmJsbVJHc0ZRaFhZUXp1dDFEbEdWcUFDN0lyWlFndUpTNC1uN05HV3lkd2czN3AyclJYOHNCRzBETVc4X2dvbEJtME0?oc=5",
       "pubDate": "Tue, 06 Oct 2026 07:00:00 GMT",
       "source": "Yahoo!ファイナンス"
     },
     {
-      "title": "ダイキン・トレンド急伸/先取り「冷感ビジネス」関連銘柄/日経平均最高値【今日の注目株＆日本株市場見通し】「デイリーZAi」4月16日号 - ダイヤモンド・オンライン",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12Zy1iNVlMb1NhTlFlbnNzTi0td0Itblp1bFVvTkcxQkxtMTRFWjlkMnFLSVFlTWRIcC1kdmZhZWMzeE5kcGFRWmpEZEJ1VFpkRWs4?oc=5",
-      "pubDate": "Thu, 16 Apr 2026 10:03:50 GMT",
+      "title": "注目株ランキング【日経】株価検索アクセス数 上位200銘柄 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UUGJObTBvOFl4ZDJ0ZURrdnNTb19qLTRnUllRWnhOeXBOaHNDYm9vLVBMbllUa2dxV3lJa1F4ZXBwQ0VVdG42WjJsbUxyRzNKNjNqRnh4alYzcDJaZFluZUdR?oc=5",
+      "pubDate": "Tue, 08 Oct 2024 05:27:09 GMT",
+      "source": "日本経済新聞"
+    },
+    {
+      "title": "3月高配当株ランキング！ 関西ペイント・マツダ・SANKYOなど/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」3月6日号 - ダイヤモンド・オンライン",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84RHZ0MmZMT3NVckR2NWlkdjF6aVp1NGpRN0pjM0p4V1lGNjZVV1lqQ1Frd1JlRHhXU1M2a19tc0E2YVRaN0xNaTV1R2dBS1hHSFQw?oc=5",
+      "pubDate": "Fri, 06 Mar 2026 08:00:00 GMT",
       "source": "ダイヤモンド・オンライン"
     },
     {
@@ -144,22 +150,16 @@
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zZkVvdXRWc0d3MWFNZE5hRzM0cENBZzF5TnlLNENUWndNenIwQXdUSF95UDlta0VyZExOdEdWTXZZclhWeWp1eC11dU12NEprdE1WV0lEQ1pINzVfOWZ6Wg?oc=5",
       "pubDate": "Thu, 28 May 2026 07:00:00 GMT",
       "source": "マネックス証券"
-    },
-    {
-      "title": "今、話題の「モメンタム」とは？ 投資を上昇トレンドでとらえる21銘柄集中の日本株ファンド（Finasee） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MMGF4cnRDeUgxZlBnRnkwTHhpRVpfcDMyMlpZb0pVMnJqODRxZjNYSlpybFFHODlUVlRFZVpEVVR1Y0xUbWhvS3BtUjFudkJkenRILUQxbUZUMmE0SFd1WVJic1o4Tnc5TnkzU3Q2UEFIRWVFS0FaU1J6dzNUSU0?oc=5",
-      "pubDate": "Fri, 23 Oct 2026 07:00:00 GMT",
-      "source": "Yahoo!ニュース"
     }
   ],
   "themes": [
     {
       "name": "AI",
-      "count": 32
+      "count": 30
     },
     {
       "name": "データセンター",
-      "count": 30
+      "count": 28
     },
     {
       "name": "防衛",
@@ -171,14 +171,14 @@
     },
     {
       "name": "電力",
-      "count": 17
-    },
-    {
-      "name": "インフラ",
-      "count": 14
+      "count": 18
     },
     {
       "name": "レアアース",
+      "count": 12
+    },
+    {
+      "name": "インフラ",
       "count": 12
     },
     {
