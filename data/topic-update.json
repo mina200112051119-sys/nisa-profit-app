@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-27T05:42:13.005930+00:00",
+  "updated_at": "2026-12-27T16:20:03.198422+00:00",
   "headlines": [
+    {
+      "title": "日本株 値上がり率ランキング(値動き) - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBULWkyT3dyX1VUS1l5R3FlZTN2M2hpb0NoWm9Qek0za0t2QjE3b0g3cTlaODFrTlJ0TEd6VzdUNmhOLWRFekE1TUNaRHl1MUY1VkdRRFYyLWk5LTQ4Vjd3MmxXdUlDMm8?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 06:50:00 GMT",
+      "source": "日本経済新聞"
+    },
     {
       "title": "ｅｓｔｉｅ、ｉｓｐａｃｅ◆今日のフィスコ注目銘柄◆ - Yahoo!ファイナンス",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUHdEQ3hIUWp5YkR1OUlRUThhQ0lXb2RicGljRHoyT01ObHJ4VnZXZVVUWnJLd1BuS1NteHlkZktxYWhfTHh3MzAyZkxTU2Y0Sm9oTmpTQVIzSjRvNzFnaHBfT2xIdzRyRUo3VDUyS091RXp2djFjbi1ISERZb0NaV2s3UWJMRDQ?oc=5",
@@ -86,18 +92,6 @@
       "source": "Yahoo!ファイナンス"
     },
     {
-      "title": "カナモト、明電舎◆今日のフィスコ注目銘柄◆ - Yahoo!ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNjg1eVVjcUVJbHBWTmRlUmtrTzZuenpaQTg0dHhMajMyWnp1R2U1LVJ1SVBUc0RqTUxKUWVCajUzcVpQUFJKNmxIN3NoMnE0VkE4SXVxalpqTk9JV0pKZ0psMVc1d00xOE8wSU52Mm9qb3BsSzh5YXMyVXVONDFVU2x2NHRQX2c?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
-      "source": "Yahoo!ファイナンス"
-    },
-    {
-      "title": "日経平均株価 構成銘柄一覧 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GdE1xZW04ZjNkTXQ3MEFWd1dCZEJwem5BeUJUMWlMNzl4SURNbUN6TjB4cUtDRkRwZFBoYWtPbHIyaW42eTNiNVowWlRpZlBoS3BoV3l3bmVKVWI3SGhUV3M4NnY4UURSSjBj?oc=5",
-      "pubDate": "Tue, 19 May 2026 07:18:27 GMT",
-      "source": "日本経済新聞"
-    },
-    {
       "title": "先週の話題レポート: 今後の上昇を見据えた銘柄選択(フィスコ) - Yahoo!ファイナンス",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTDVQR2gzeU9JbmlzZUtLTHY2dDR4a2pyRDJrdVVvSS00cVV5aGJoRC0zMWF3cU5tV0txdThxRl9sTEt4RUs4blBkMGVkZjk5NXFSSW05UTZ1d1FNa2c1RE8wSU9zWDgzN3hDaWs1ZFBTUGZvMGFkMEs0VU5hMDlHSEhmQm5oREE?oc=5",
       "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
@@ -126,6 +120,12 @@
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GY242VV9FUVdsZklZUXpxOHh5ZHd6R3d1b01QelFMQnBFdlRBWFQxekhkS2drQWEyZDlMQW9wT0tYcHAwVkU5RDVSVnQ0NV9URXg4?oc=5",
       "pubDate": "Tue, 02 Jun 2026 10:01:47 GMT",
       "source": "ダイヤモンド・オンライン"
+    },
+    {
+      "title": "値上がり率 :投信ランキング :投資信託 :マーケット :日経電子版 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lODVpU3lQby0yNDV5LS1ubDh2SExETi16X01yLWRvaUZ4eUh6bTRhRXVXZm9VcnN6dF9mWkVnUlBJVGs1b1k2aTU2LUJodkJjV1djTzItSGFfUUhqSHlYQVdqV1VEV1kzdHc?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 08:00:00 GMT",
+      "source": "日本経済新聞"
     },
     {
       "title": "話題株ピックアップ【夕刊】（3）：鶴見製、日本ＣＭＫ、ホーチキ - 株探",
@@ -159,19 +159,19 @@
     },
     {
       "name": "AI",
-      "count": 29
+      "count": 28
     },
     {
       "name": "防衛",
       "count": 19
     },
     {
-      "name": "半導体",
-      "count": 15
-    },
-    {
       "name": "インフラ",
       "count": 13
+    },
+    {
+      "name": "半導体",
+      "count": 12
     },
     {
       "name": "電力",
