@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:17:18.885046+00:00",
+  "updated_at": "2026-12-31T17:19:10.523455+00:00",
   "headlines": [
     {
       "title": "メタプラ、稀元素◆今日のフィスコ注目銘柄◆ - Yahoo!ファイナンス",
@@ -122,16 +122,22 @@
       "source": "ダイヤモンド・オンライン"
     },
     {
+      "title": "現在、株の世界では「国策銘柄」が話題となり、「17の戦略分野」という言葉もトレンドとなっています。本誌はその戦略分野としての「政策銘柄」を取り上げ短期、中長期の投資テーマに絞った成長株投資ムックです。 - PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tVk5sbEJmV2Q5NGFsaWhpcGk2RFRZY0JzNUxMTi1lWWhqM0lxRmY4Ukx5dDJZZWpTaGJPYWdPSWgtd1o0Z3kxanNFMFFiYlJfTVdPb0U1Z0NSa0dlR0lHN0pBVGR3OTI1SkVZ?oc=5",
+      "pubDate": "Thu, 26 Feb 2026 08:00:00 GMT",
+      "source": "PR TIMES"
+    },
+    {
       "title": "話題株ピックアップ【夕刊】（1）：日本電技、ＫＯＡ、愛媛銀 - 株探",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wRGhrV2xjbzRMbFM2LXhoR2dtY2xoS0sxSWlicFJZZzNmVk02YnRXUmFiWVdJaWRkeGlFSjV3ejhtVGpwVXBlbGtUdkZ3R3R5b1U2SlpqVjVvczY0RVZGLQ?oc=5",
       "pubDate": "Fri, 24 Jul 2026 07:00:00 GMT",
       "source": "株探"
     },
     {
-      "title": "現在、株の世界では「国策銘柄」が話題となり、「17の戦略分野」という言葉もトレンドとなっています。本誌はその戦略分野としての「政策銘柄」を取り上げ短期、中長期の投資テーマに絞った成長株投資ムックです。 - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tVk5sbEJmV2Q5NGFsaWhpcGk2RFRZY0JzNUxMTi1lWWhqM0lxRmY4Ukx5dDJZZWpTaGJPYWdPSWgtd1o0Z3kxanNFMFFiYlJfTVdPb0U1Z0NSa0dlR0lHN0pBVGR3OTI1SkVZ?oc=5",
-      "pubDate": "Thu, 26 Feb 2026 08:00:00 GMT",
-      "source": "PR TIMES"
+      "title": "注目株ランキング【日経】株価検索アクセス数 上位200銘柄 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UUGJObTBvOFl4ZDJ0ZURrdnNTb19qLTRnUllRWnhOeXBOaHNDYm9vLVBMbllUa2dxV3lJa1F4ZXBwQ0VVdG42WjJsbUxyRzNKNjNqRnh4alYzcDJaZFluZUdR?oc=5",
+      "pubDate": "Tue, 08 Oct 2024 05:27:09 GMT",
+      "source": "日本経済新聞"
     },
     {
       "title": "今、話題の「モメンタム」とは？ 投資を上昇トレンドでとらえる21銘柄集中の日本株ファンド（Finasee） - Yahoo!ニュース",
@@ -144,30 +150,28 @@
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mLXhqRW5rSXVyVGxicWs4LUtjTnFBbE9LOHVtRUV1aFJLczd2X1Nkc0x0RU9BS1BVTFlmYWJWN0dsc0I3cTNOa2RwbmpRSGEwUEpQbtIBV0FVX3lxTE1LUVlPT2trM2NqN0FJNVp6LTN5bmd2VlBsdEVJQ2hOeHBISUY2UlFCeDhRNC03UmtPWWpiT0NmSWRkQzBHY3dlRjNMZko0MzJBcGl6czEzSQ?oc=5",
       "pubDate": "Thu, 26 Feb 2026 08:00:00 GMT",
       "source": "マネクリ"
-    },
-    {
-      "title": "【日本株】株価上昇に期待できる｢2026年の大本命株｣5銘柄！ フィジカルAIが話題の｢ファナック｣、今期は減益も来期は2ケタ増益予想の｢トヨタ自動車｣に注目！ - ダイヤモンド・オンライン",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tczR2TW5xbzM4ckN6azNZOFNONWhRa1RFSjdOQk1iQjdHWTNXSjJobWZZN2dRd1pEcE9LdHh4NzhOcEFsc20zWXFQWmxEZnhRYm9n?oc=5",
-      "pubDate": "Fri, 20 Feb 2026 08:00:00 GMT",
-      "source": "ダイヤモンド・オンライン"
     }
   ],
   "themes": [
     {
-      "name": "データセンター",
-      "count": 28
+      "name": "AI",
+      "count": 34
     },
     {
-      "name": "AI",
-      "count": 20
+      "name": "データセンター",
+      "count": 26
     },
     {
       "name": "防衛",
       "count": 19
     },
     {
+      "name": "半導体",
+      "count": 17
+    },
+    {
       "name": "電力",
-      "count": 15
+      "count": 14
     },
     {
       "name": "インフラ",
@@ -180,10 +184,6 @@
     {
       "name": "宇宙",
       "count": 6
-    },
-    {
-      "name": "半導体",
-      "count": 4
     }
   ]
 }
