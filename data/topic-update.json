@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-02T06:08:08.758060+00:00",
+  "updated_at": "2027-01-02T16:23:54.998646+00:00",
   "headlines": [
     {
       "title": "日本株 値上がり率ランキング(値動き) - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBULWkyT3dyX1VUS1l5R3FlZTN2M2hpb0NoWm9Qek0za0t2QjE3b0g3cTlaODFrTlJ0TEd6VzdUNmhOLWRFekE1TUNaRHl1MUY1VkdRRFYyLWk5LTQ4Vjd3MmxXdUlDMm8?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 06:51:00 GMT",
+      "pubDate": "Wed, 30 Dec 2026 06:50:00 GMT",
       "source": "日本経済新聞"
     },
     {
@@ -155,27 +155,35 @@
   "themes": [
     {
       "name": "AI",
-      "count": 31
+      "count": 32
     },
     {
       "name": "データセンター",
-      "count": 26
+      "count": 28
     },
     {
       "name": "防衛",
-      "count": 16
+      "count": 19
     },
     {
       "name": "半導体",
+      "count": 16
+    },
+    {
+      "name": "レアアース",
       "count": 13
     },
     {
       "name": "電力",
-      "count": 13
+      "count": 12
     },
     {
       "name": "インフラ",
-      "count": 13
+      "count": 12
+    },
+    {
+      "name": "宇宙",
+      "count": 7
     }
   ]
 }
